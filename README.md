@@ -1,0 +1,2 @@
+# MCSWSMP
+MCWSMP Minecraft Server
